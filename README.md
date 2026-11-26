@@ -9,4 +9,4 @@ Tecnologias utilizadas:
 - Git
 - GitHub
 
-Autor: Seu nome
+Autor: Vitor Campos
